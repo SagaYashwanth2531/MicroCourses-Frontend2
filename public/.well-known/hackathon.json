@@ -1,0 +1,21 @@
+{
+  "hackathon": "MicroCourses LMS",
+  "team": "Your Team Name",
+  "project": {
+    "name": "MicroCourses LMS",
+    "description": "A comprehensive Learning Management System for micro courses",
+    "version": "1.0.0",
+    "repository": "https://github.com/yourusername/microcourses-lms"
+  },
+  "features": [
+    "User authentication",
+    "Role-based access control",
+    "Course creation workflow",
+    "Progress tracking",
+    "Certificate generation"
+  ],
+  "tech_stack": {
+    "backend": ["Node.js", "Express", "MongoDB"],
+    "frontend": ["React", "Tailwind CSS"]
+  }
+}
